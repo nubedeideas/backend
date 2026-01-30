@@ -1,0 +1,17 @@
+# GIRAS - Requirements Production
+# Dependencias para entorno de producción
+
+-r base.txt
+
+# Production Server
+gunicorn==21.2.0
+gevent==23.9.1
+
+# Monitoring & Logging
+sentry-sdk==1.39.1
+
+# Performance
+django-redis==5.4.0
+
+# Security
+django-ratelimit==4.1.0
